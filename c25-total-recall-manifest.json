@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/AI",
+  "stack": [
+    ".go(75)",
+    ".js(27)",
+    ".css(23)",
+    ".webp(21)"
+  ],
+  "what_it_does": "Sovereign Build: AI",
+  "file_count": 230,
+  "gh_pages_url": "https://faceprintpay.github.io/AI/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/entrypoint_chain.sh",
+    "recovered://ALL-FILES/.aios/blueprint.md",
+    "recovered://ALL-FILES/.aios/manifest.json",
+    "recovered://ALL-FILES/.aios/parental_context.json",
+    "recovered://ALL-FILES/aimetaverse/deploy.sh",
+    "recovered://ALL-FILES/downloads/AiKre8tive/SMOKING_GUN_EVIDENCE_20251221_084857/EVIDENCE_INDEX.md",
+    "recovered://ALL-FILES/downloads/AiKre8tive/SystemSync/20251221_034828/MASTER_INDEX (3).md",
+    "recovered://ALL-FILES/downloads/AiKre8tive/SystemSync/20251221_034828/artifacts/SovereignAI/recorn/README (9).md",
+    "recovered://ALL-FILES/downloads/AiKre8tive/SystemSync/20251221_034828/scans/20251221_033550/REPORT (2).md",
+    "recovered://ALL-FILES/downloads/AiKre8tive/SystemSync/20251221_034828/scans/20251221_033804/SYSTEM_REPORT (2).md"
+  ],
+  "synced_at": "2026-12-21T21:15:44.319548"
+}
